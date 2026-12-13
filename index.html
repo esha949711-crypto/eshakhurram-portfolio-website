@@ -217,6 +217,12 @@ footer{background:#080a15;border-top:1px solid var(--line)}#top{background:linea
 @media(max-width:620px){.wrap{padding:0 18px}.card{padding:22px;border-radius:18px}.project-card{min-height:0}.project-tabs{padding:6px}.project-tab{font-size:.78rem;padding:9px 10px}}
 @media(prefers-reduced-motion:reduce){.frame,.hero .reveal:first-child,.hero .frame{animation:none!important}.card,.btn,.chip,.project-tab{transition:none!important}}
 
+
+/* Transparent burgundy profile portrait: preserve the full image without cropping. */
+.frame{aspect-ratio:4/5;max-width:360px}
+.photo{background:radial-gradient(ellipse at 50% 35%,rgba(182,156,255,.16),transparent 68%),linear-gradient(155deg,var(--bg2),var(--bg))}
+.photo img{object-fit:contain;object-position:center bottom;width:100%;height:100%;padding:0}
+@media(max-width:820px){.frame{aspect-ratio:4/5;max-width:270px}}
 </style>
 </head>
 <body>
@@ -237,7 +243,7 @@ footer{background:#080a15;border-top:1px solid var(--line)}#top{background:linea
 <p class="intro">Hello! I'm Esha Khurram from Multan, Pakistan. I enjoy mathematical problem-solving, creative design, video editing, AI video creation, and building useful digital projects. I bring analytical thinking and creativity together to develop practical, engaging work.</p>
 <div class="cta"><a class="btn" href="#skills">Explore My Work</a><a class="btn purple" href="projects/artifact-multan-smart-supply-chain-optimization.html" target="_blank" rel="noopener noreferrer">Artifact ↗</a><a class="btn ghost" href="#contact">Contact Me</a></div>
 </div>
-<div class="frame reveal"><div class="photo" id="photo"><img src="assets/esha-profile.webp" alt="Esha Khurram" style="object-position:50% 20%"></div></div>
+<div class="frame reveal"><div class="photo" id="photo"><img src="assets/esha-profile-burgundy.webp" alt="Esha Khurram wearing a burgundy hijab and black niqab" onerror="this.onerror=null;this.src='assets/esha-profile.webp'"></div></div>
 </div></section>
 
 <section class="stats"><div class="wrap grid">
